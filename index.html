@@ -72,12 +72,13 @@
        ========================================= */
     .app-shell {
       width: 100%;
-      max-width: 520px;
+      max-width: 600px;
+      min-height: 100dvh;
       margin: 0 auto;
-      padding: calc(var(--safe-top) + 14px) calc(var(--safe-right) + 14px) calc(var(--safe-bottom) + 28px) calc(var(--safe-left) + 14px);
+      padding: calc(var(--safe-top) + 12px) calc(var(--safe-right) + 10px) calc(var(--safe-bottom) + 18px) calc(var(--safe-left) + 10px);
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
     }
 
     .app-header {
@@ -85,7 +86,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      padding: 2px 2px 0;
+      padding: 2px 4px 0;
     }
 
     .brand-title {
@@ -162,7 +163,7 @@
     }
 
     /* =========================================
-       3. Section 1: Single Flexible Schedule Image
+       3. Section 1: Large Schedule Image (Original Aspect Ratio)
        ========================================= */
     .schedule-card {
       width: 100%;
@@ -174,8 +175,8 @@
 
     .empty-upload {
       width: 100%;
-      min-height: 170px;
-      padding: 28px 20px;
+      min-height: 220px;
+      padding: 32px 20px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -195,8 +196,8 @@
     }
 
     .empty-icon {
-      width: 48px;
-      height: 48px;
+      width: 52px;
+      height: 52px;
       border-radius: 14px;
       background-color: var(--bg-elevated);
       border: 1px solid var(--border-subtle);
@@ -207,8 +208,8 @@
     }
 
     .empty-icon svg {
-      width: 24px;
-      height: 24px;
+      width: 26px;
+      height: 26px;
       stroke: currentColor;
       fill: none;
       stroke-width: 2;
@@ -217,7 +218,7 @@
     }
 
     .empty-title {
-      font-size: 15px;
+      font-size: 16px;
       font-weight: 700;
       color: var(--text-primary);
     }
@@ -275,17 +276,18 @@
     }
 
     /* =========================================
-       4. Section 2: Silent Rest Timer
+       4. Section 2: Larger Silent Rest Timer (Bottom)
        ========================================= */
     .timer-card {
       width: 100%;
+      margin-top: auto;
       background-color: var(--bg-card);
       border: 1.5px solid var(--border-subtle);
       border-radius: var(--radius-lg);
-      padding: 20px 16px 18px;
+      padding: 24px 18px 22px;
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 20px;
       transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
     }
 
@@ -308,12 +310,12 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 12px;
+      gap: 14px;
       cursor: pointer;
     }
 
     .timer-digits {
-      font-size: clamp(58px, 17vw, 76px);
+      font-size: clamp(74px, 22vw, 96px);
       font-weight: 800;
       line-height: 1;
       letter-spacing: -2px;
@@ -334,7 +336,7 @@
 
     .progress-track {
       width: 100%;
-      height: 8px;
+      height: 10px;
       background-color: var(--bg-elevated);
       border-radius: 999px;
       overflow: hidden;
@@ -361,12 +363,12 @@
 
     .preset-btn {
       appearance: none;
-      height: 54px;
+      height: 58px;
       background-color: var(--bg-elevated);
       border: 1.5px solid var(--border-subtle);
       border-radius: var(--radius-md);
       color: var(--text-primary);
-      font-size: 17px;
+      font-size: 18px;
       font-weight: 700;
       font-variant-numeric: tabular-nums;
       cursor: pointer;
@@ -391,19 +393,19 @@
 
     .preset-btn.btn-reset {
       color: var(--text-secondary);
-      font-size: 15px;
+      font-size: 16px;
     }
 
     /* Huge Chunky Tactile 3D Main Play/Pause Button */
     .primary-btn {
       appearance: none;
       width: 100%;
-      height: 82px;
+      height: 88px;
       border: none;
       border-radius: 18px;
       background: linear-gradient(180deg, #10b981 0%, #059669 100%);
       color: #022c22;
-      font-size: 21px;
+      font-size: 23px;
       font-weight: 800;
       letter-spacing: 0.2px;
       display: flex;
@@ -433,160 +435,14 @@
     }
 
     .primary-btn svg {
-      width: 26px;
-      height: 26px;
+      width: 28px;
+      height: 28px;
       fill: currentColor;
       flex-shrink: 0;
     }
 
     /* =========================================
-       5. Section 3: Clean Exercise & Weight Log
-       ========================================= */
-    .log-card {
-      width: 100%;
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .log-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .log-title-wrap {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      min-width: 0;
-    }
-
-    .log-title {
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--text-primary);
-      white-space: nowrap;
-    }
-
-    .save-status {
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--text-secondary);
-      background-color: var(--bg-elevated);
-      border: 1px solid var(--border-subtle);
-      padding: 3px 8px;
-      border-radius: 999px;
-      white-space: nowrap;
-    }
-
-    .save-status.synced {
-      color: var(--emerald-light);
-      border-color: rgba(16, 185, 129, 0.28);
-      background-color: rgba(16, 185, 129, 0.1);
-    }
-
-    .add-row-btn {
-      appearance: none;
-      background-color: rgba(16, 185, 129, 0.14);
-      border: 1px solid rgba(16, 185, 129, 0.35);
-      color: var(--emerald-light);
-      font-size: 13px;
-      font-weight: 700;
-      padding: 7px 12px;
-      border-radius: 999px;
-      cursor: pointer;
-      white-space: nowrap;
-      transition: transform 0.1s ease, background-color 0.15s ease;
-    }
-
-    .add-row-btn:active {
-      transform: scale(0.95);
-      background-color: rgba(16, 185, 129, 0.24);
-    }
-
-    .log-list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .log-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      width: 100%;
-    }
-
-    .log-input {
-      appearance: none;
-      -webkit-appearance: none;
-      background-color: var(--bg-elevated);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-sm);
-      color: var(--text-primary);
-      font-family: inherit;
-      font-size: 16px; /* Prevents iOS Safari auto-zoom */
-      padding: 11px 12px;
-      outline: none;
-      user-select: text;
-      -webkit-user-select: text;
-      transition: border-color 0.15s ease, background-color 0.15s ease;
-    }
-
-    .log-input::placeholder {
-      color: var(--text-muted);
-      font-size: 14px;
-    }
-
-    .log-input:focus {
-      border-color: var(--emerald);
-      background-color: #18181d;
-    }
-
-    .log-input-name {
-      flex: 1 1 58%;
-      min-width: 0;
-    }
-
-    .log-input-weight {
-      flex: 0 1 34%;
-      min-width: 96px;
-      text-align: center;
-      font-weight: 700;
-      color: var(--emerald-light);
-    }
-
-    .delete-row-btn {
-      appearance: none;
-      width: 34px;
-      height: 34px;
-      flex-shrink: 0;
-      border: none;
-      border-radius: 10px;
-      background-color: transparent;
-      color: var(--text-muted);
-      font-size: 20px;
-      line-height: 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
-
-    .delete-row-btn:active {
-      background-color: rgba(239, 68, 68, 0.15);
-      color: var(--danger);
-    }
-
-    /* =========================================
-       6. Fullscreen Lightbox Modal
+       5. Fullscreen Lightbox Modal
        ========================================= */
     .lightbox-modal {
       position: fixed;
@@ -662,7 +518,7 @@
     }
 
     /* =========================================
-       7. Supabase Auth & Sync Modal
+       6. Supabase Auth & Sync Modal
        ========================================= */
     .modal-backdrop {
       position: fixed;
@@ -860,7 +716,7 @@
       </div>
     </header>
 
-    <!-- Section 1: Single Flexible Schedule Image -->
+    <!-- Section 1: Large Flexible Schedule Image -->
     <section class="schedule-card" aria-label="รูปตารางเวท">
       <div class="empty-upload" id="emptyUpload">
         <div class="empty-icon">
@@ -881,7 +737,7 @@
       <input type="file" id="fileInput" accept="image/*">
     </section>
 
-    <!-- Section 2: Silent Rest Timer -->
+    <!-- Section 2: Larger Silent Rest Timer (Bottom) -->
     <section class="timer-card" id="timerCard" aria-label="จับเวลาพักเซ็ต">
       <div class="timer-display-wrap" id="timerDisplayWrap">
         <div class="timer-digits" id="timerDigits">03:00</div>
@@ -900,19 +756,6 @@
       </div>
 
       <button class="primary-btn" id="primaryBtn" type="button"></button>
-    </section>
-
-    <!-- Section 3: Clean Exercise & Weight Log -->
-    <section class="log-card" aria-label="บันทึกท่าและน้ำหนัก">
-      <div class="log-header">
-        <div class="log-title-wrap">
-          <h2 class="log-title">บันทึกท่า &amp; น้ำหนัก</h2>
-          <span class="save-status" id="saveStatus">บันทึกในเครื่อง</span>
-        </div>
-        <button class="add-row-btn" id="addRowBtn" type="button">+ เพิ่มท่า</button>
-      </div>
-
-      <div class="log-list" id="logList"></div>
     </section>
   </main>
 
@@ -975,10 +818,9 @@
 
       /* =========================================
          0. SUPABASE CONFIGURATION
-         ใส่ค่า Project URL และ anon public key จาก Supabase ที่นี่
          ========================================= */
-const SUPABASE_URL = 'https://owwpmrabizcflypmojew.supabase.co';
-const SUPABASE_ANON_KEY = 'sb_publishable_NtXifWop9eM7YtAFlqQpig_2wY2MurV';
+      const SUPABASE_URL = 'https://owwpmrabizcflypmojew.supabase.co';
+      const SUPABASE_ANON_KEY = 'sb_publishable_NtXifWop9eM7YtAFlqQpig_2wY2MurV';
 
       const isSupabaseConfigured =
         SUPABASE_URL !== '' &&
@@ -994,11 +836,9 @@ const SUPABASE_ANON_KEY = 'sb_publishable_NtXifWop9eM7YtAFlqQpig_2wY2MurV';
          1. Local Storage Keys & State
          ========================================= */
       const LS_IMAGE_KEY = 'gym_timer_schedule_img_v2';
-      const LS_LOGS_KEY = 'gym_timer_workout_logs_v2';
 
       let currentUser = null;
       let scheduleImageDataUrl = null;
-      let workoutLogs = [];
       let cloudSyncTimer = null;
       let lastSyncedAt = null;
 
@@ -1021,10 +861,6 @@ const SUPABASE_ANON_KEY = 'sb_publishable_NtXifWop9eM7YtAFlqQpig_2wY2MurV';
       const plus30Btn = document.getElementById('plus30Btn');
       const resetTimerBtn = document.getElementById('resetTimerBtn');
       const primaryBtn = document.getElementById('primaryBtn');
-
-      const logList = document.getElementById('logList');
-      const addRowBtn = document.getElementById('addRowBtn');
-      const saveStatus = document.getElementById('saveStatus');
 
       const lightboxModal = document.getElementById('lightboxModal');
       const lightboxCloseBtn = document.getElementById('lightboxCloseBtn');
@@ -1353,94 +1189,7 @@ const SUPABASE_ANON_KEY = 'sb_publishable_NtXifWop9eM7YtAFlqQpig_2wY2MurV';
       updateTimerUI();
 
       /* =========================================
-         6. Clean Exercise & Weight Log Rows
-         ========================================= */
-      function setSaveBadge(text, isSynced) {
-        saveStatus.textContent = text;
-        saveStatus.classList.toggle('synced', Boolean(isSynced));
-      }
-
-      function saveLogsLocally() {
-        try {
-          localStorage.setItem(LS_LOGS_KEY, JSON.stringify(workoutLogs));
-        } catch (err) {
-          console.warn('Could not save logs locally:', err);
-        }
-      }
-
-      function ensureAtLeastOneRow() {
-        if (!Array.isArray(workoutLogs) || workoutLogs.length === 0) {
-          workoutLogs = [{ name: '', weight: '' }];
-        }
-      }
-
-      function renderWorkoutLogs() {
-        ensureAtLeastOneRow();
-        logList.innerHTML = '';
-
-        workoutLogs.forEach((item, index) => {
-          const row = document.createElement('div');
-          row.className = 'log-row';
-
-          const nameInput = document.createElement('input');
-          nameInput.type = 'text';
-          nameInput.className = 'log-input log-input-name';
-          nameInput.placeholder = 'ชื่อท่า เช่น Incline DB Press';
-          nameInput.value = item.name || '';
-          nameInput.addEventListener('input', (e) => {
-            workoutLogs[index].name = e.target.value;
-            handleLogsChanged();
-          });
-
-          const weightInput = document.createElement('input');
-          weightInput.type = 'text';
-          weightInput.className = 'log-input log-input-weight';
-          weightInput.placeholder = 'น้ำหนัก / ครั้ง';
-          weightInput.value = item.weight || '';
-          weightInput.addEventListener('input', (e) => {
-            workoutLogs[index].weight = e.target.value;
-            handleLogsChanged();
-          });
-
-          const delBtn = document.createElement('button');
-          delBtn.type = 'button';
-          delBtn.className = 'delete-row-btn';
-          delBtn.setAttribute('aria-label', 'ลบแถวนี้');
-          delBtn.innerHTML = '&times;';
-          delBtn.addEventListener('click', () => {
-            workoutLogs.splice(index, 1);
-            ensureAtLeastOneRow();
-            renderWorkoutLogs();
-            handleLogsChanged();
-          });
-
-          row.appendChild(nameInput);
-          row.appendChild(weightInput);
-          row.appendChild(delBtn);
-          logList.appendChild(row);
-        });
-      }
-
-      function handleLogsChanged() {
-        saveLogsLocally();
-        if (currentUser && supabaseClient) {
-          setSaveBadge('กำลังซิงก์...', false);
-          scheduleCloudSync();
-        } else {
-          setSaveBadge('บันทึกในเครื่อง ✓', true);
-        }
-      }
-
-      addRowBtn.addEventListener('click', () => {
-        workoutLogs.push({ name: '', weight: '' });
-        renderWorkoutLogs();
-        handleLogsChanged();
-        const inputs = logList.querySelectorAll('.log-input-name');
-        if (inputs.length > 0) inputs[inputs.length - 1].focus();
-      });
-
-      /* =========================================
-         7. Supabase Auth & Cloud Sync
+         6. Supabase Auth & Cloud Sync (Schedule Image)
          ========================================= */
       function updateSyncHeaderUI(state) {
         syncBtn.classList.remove('sync-online', 'sync-working');
@@ -1518,13 +1267,11 @@ const SUPABASE_ANON_KEY = 'sb_publishable_NtXifWop9eM7YtAFlqQpig_2wY2MurV';
       async function pushDataToCloud() {
         if (!currentUser || !supabaseClient) return;
         updateSyncHeaderUI('working');
-        setSaveBadge('กำลังซิงก์...', false);
 
         try {
           const payload = {
             user_id: currentUser.id,
             schedule_image: scheduleImageDataUrl,
-            workout_logs: workoutLogs,
             updated_at: new Date().toISOString()
           };
 
@@ -1536,12 +1283,10 @@ const SUPABASE_ANON_KEY = 'sb_publishable_NtXifWop9eM7YtAFlqQpig_2wY2MurV';
 
           lastSyncedAt = new Date();
           updateSyncHeaderUI('online');
-          setSaveBadge('ซิงก์แล้ว ✓', true);
           updateLastSyncLabel();
         } catch (err) {
           console.error('Cloud push error:', err);
           updateSyncHeaderUI('offline');
-          setSaveBadge('ซิงก์ไม่สำเร็จ', false);
           setAuthFeedback('ไม่สามารถบันทึกขึ้นคลาวด์ได้: ' + (err.message || 'ลองใหม่อีกครั้ง'), 'error');
         }
       }
@@ -1549,12 +1294,11 @@ const SUPABASE_ANON_KEY = 'sb_publishable_NtXifWop9eM7YtAFlqQpig_2wY2MurV';
       async function pullDataFromCloud() {
         if (!currentUser || !supabaseClient) return;
         updateSyncHeaderUI('working');
-        setSaveBadge('กำลังโหลด...', false);
 
         try {
           const { data, error } = await supabaseClient
             .from('user_gym_data')
-            .select('schedule_image, workout_logs, updated_at')
+            .select('schedule_image, updated_at')
             .eq('user_id', currentUser.id)
             .maybeSingle();
 
@@ -1565,25 +1309,17 @@ const SUPABASE_ANON_KEY = 'sb_publishable_NtXifWop9eM7YtAFlqQpig_2wY2MurV';
               renderScheduleImage(data.schedule_image);
               saveImageLocally(data.schedule_image);
             }
-            if (Array.isArray(data.workout_logs) && data.workout_logs.length > 0) {
-              workoutLogs = data.workout_logs;
-              saveLogsLocally();
-              renderWorkoutLogs();
-            }
             lastSyncedAt = data.updated_at ? new Date(data.updated_at) : new Date();
           } else {
-            // No cloud row yet: push current local data up
             await pushDataToCloud();
             return;
           }
 
           updateSyncHeaderUI('online');
-          setSaveBadge('ซิงก์แล้ว ✓', true);
           updateLastSyncLabel();
         } catch (err) {
           console.error('Cloud pull error:', err);
           updateSyncHeaderUI('offline');
-          setSaveBadge('โหลดคลาวด์ไม่สำเร็จ', false);
         }
       }
 
@@ -1661,29 +1397,18 @@ const SUPABASE_ANON_KEY = 'sb_publishable_NtXifWop9eM7YtAFlqQpig_2wY2MurV';
         currentUser = null;
         lastSyncedAt = null;
         updateSyncHeaderUI('offline');
-        setSaveBadge('บันทึกในเครื่อง', false);
         setAuthFeedback('ออกจากระบบแล้ว');
         refreshAuthModalView();
       });
 
       /* =========================================
-         8. Initial Boot (Local First, then Cloud)
+         7. Initial Boot (Local First, then Cloud)
          ========================================= */
       function initLocalData() {
         try {
           const savedImg = localStorage.getItem(LS_IMAGE_KEY);
           if (savedImg) renderScheduleImage(savedImg);
         } catch (e) {}
-
-        try {
-          const savedLogs = localStorage.getItem(LS_LOGS_KEY);
-          if (savedLogs) {
-            const parsed = JSON.parse(savedLogs);
-            if (Array.isArray(parsed)) workoutLogs = parsed;
-          }
-        } catch (e) {}
-
-        renderWorkoutLogs();
       }
 
       async function initCloudSession() {
